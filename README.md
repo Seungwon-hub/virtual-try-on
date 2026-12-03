@@ -6,7 +6,7 @@
 
 ![final result](results/final_synthesis_1.png)
 
-## My Role (김승원)
+## My Role
 
 | 담당 | 내용 | 노트북 |
 |---|---|---|
@@ -49,12 +49,12 @@
 ```
 virtual-try-on/
 ├── notebooks/
-│   ├── 01_pose_detection.ipynb    # 포즈 검출 모듈 (김승원)
-│   ├── 02_warping_pipeline.ipynb  # 품질 필터 + 하의 분할 워핑 (김승원)
+│   ├── 01_pose_detection.ipynb    # 포즈 검출 모듈
+│   ├── 02_warping_pipeline.ipynb  # 품질 필터 + 하의 분할 워핑
 │   └── 03_final_demo.ipynb        # 팀 최종 통합본
 ├── data/                          # 옷 앵커 JSON (이미지는 미포함, data/README.md 참고)
 ├── results/                       # 단계별 결과 이미지
-├── docs/report.pdf                # 최종 보고서 (영문)
+├── docs/report.pdf                # 최종 보고서
 └── requirements.txt
 ```
 
@@ -76,7 +76,3 @@ virtual-try-on/
 ## Environment
 
 Python 3 · opencv-python 4.12.0.88 · mediapipe 0.10.14 · Google Colab
-
-## Team
-
-김승원 · 손현경 · 김서영 · 임가윤
